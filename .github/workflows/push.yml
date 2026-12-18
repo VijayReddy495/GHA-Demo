@@ -1,0 +1,12 @@
+name: vijaypipeline
+on: workflow_dispatch
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: vijaypush
+        run: |
+          echo "sample push yaml"
+          echo "nikki reddy"
+          
+  
