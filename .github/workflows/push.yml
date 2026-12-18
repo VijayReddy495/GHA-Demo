@@ -1,5 +1,12 @@
-name: vijaypipeline
-on: push
+name: pull&pushrequest
+on: 
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main    
+
 jobs:
   push:
     runs-on: ubuntu-latest
