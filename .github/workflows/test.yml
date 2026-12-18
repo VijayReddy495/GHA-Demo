@@ -1,0 +1,24 @@
+name: vijaytest
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: vijaybuild
+        run: |
+          echo "------"
+          echo "build"
+  run:
+      runs-on: ubuntu-latest
+      steps:
+        - name: vijayrun
+          run: |
+            echo "------"
+            echo "run"         
+  deploy:
+      runs-on: ubuntu-latest
+      steps:
+        - name: vijaydeploy
+          run: |
+            echo "------"
+            echo "deploy"          
