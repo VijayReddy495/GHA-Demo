@@ -1,5 +1,5 @@
 name: vijaypipeline
-on: workflow_dispatch
+on: push
 jobs:
   push:
     runs-on: ubuntu-latest
